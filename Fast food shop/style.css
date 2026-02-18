@@ -1,0 +1,351 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f5f5f5;
+    min-height: 300vh;
+}
+
+
+.navbar {
+    background: #ffffff;
+    height: 78px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 40px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 22px;
+    margin-left: 100px;
+}
+
+.logo i {
+    font-size: 26px;
+}
+
+
+.location {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #555;
+    font-size: 14px;
+}
+
+
+.location span {
+    font-weight: 600;
+    color: #222;
+}
+
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.search {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: #555;
+    cursor: pointer;
+}
+
+
+.login-btn {
+    font-weight: 700;
+    font-size: 18px;
+    box-shadow: 0px 15px 20px rgba(255, 174, 0, 0.29);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background: rgba(255, 255, 255, 1);
+    color: #ffb703;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.dow {
+    height: 491px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.find {
+    background: rgba(255, 255, 255, 1);
+
+}
+
+.matn {
+    color: #f5f5f5;
+    margin-bottom: 20px;
+    font-size: 78px;
+    font-weight: 700;
+}
+
+.color {
+    margin-bottom: 20px;
+    font-size: 21px;
+    color: rgba(80, 79, 79, 1);
+}
+
+.vorb {
+    position: relative;
+}
+
+.starving {
+    left: 100px;
+    top: -432px;
+    position: absolute;
+}
+
+.find {
+    width: 856px;
+    height: 194px;
+    border-radius: 16px;
+}
+
+.find .deli {
+    color: rgba(241, 114, 40, 1);
+    font-size: 18px;
+    font-weight: 700;
+    background-color: rgba(241, 114, 40, 0.1);
+    width: 148px;
+    height: 38px;
+    border-radius: 8px;
+    padding: 10px 24px 10px 24px;
+    margin: 20px;
+    position: absolute;
+    gap: 10px;
+}
+
+.deli1 {
+    color: rgb(88, 88, 88);
+    font-size: 18px;
+    font-weight: 700;
+    width: 148px;
+    height: 38px;
+    padding: 10px 24px 10px 24px;
+    margin: 20px;
+    margin-left: 180px;
+    position: absolute;
+    gap: 10px;
+}
+
+.find input {
+    width: 593px;
+    height: 49px;
+    border-radius: 8px;
+    border: none;
+    background-color: rgba(245, 245, 245, 1);
+    padding: 7px 8px 16px;
+    gap: 12px;
+    position: absolute;
+    font-size: 20px;
+    margin-top: 120px;
+    margin-left: 20px;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.img-input {
+    outline: none;
+    padding-right: 20px;
+}
+
+.img-input input {
+    padding-left: 20px;
+}
+
+.img-input .location1 {
+    position: absolute;
+    margin-left: 50px;
+}
+
+.find .findbtn {
+    position: absolute;
+    width: 199px;
+    height: 50px;
+    border-radius: 8px;
+    font-size: 20px;
+    font-weight: 600;
+    gap: 10px;
+    border: none;
+    background-color: rgba(246, 89, 0, 1);
+    color: #f5f5f5;
+    margin-left: 640px;
+    bottom: 25px;
+}
+
+.wool .lunch {
+    position: absolute;
+    margin-left: 900px;
+    margin-top: -405px;
+    width: 604px;
+    height: 405px;
+}
+
+.container {
+    background-color: rgb(249, 249, 249);
+    width: auto;
+    height: 600px;
+    position: relative;
+    display: flex;
+    gap: 20px;
+    padding-top: 90px;
+    justify-content: space-around;
+}
+
+.container .food1 img {
+    width: 350px;
+    margin-bottom: 20px;
+
+}
+
+.container .food1 .text1 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    font-weight: 700;
+    padding-right: 0px;
+}
+
+.container .food1>.foodBtn {
+    color: rgba(241, 114, 40, 1);
+    font-size: 18px;
+    font-weight: 700;
+    background-color: rgba(241, 114, 40, 0.2);
+    width: 200px;
+    height: 38px;
+    border-radius: 8px;
+    position: absolute;
+    outline: none;
+    border: none;
+}
+
+.container_work {
+    background: #FFFF;
+    background: linear-gradient(0deg, rgba(255, 255, 255, 1) 0%, rgba(222, 209, 179, 0.53) 100%);
+    display: flex;
+    height: 518px;
+    padding-top: 120px;
+    padding-left: 20px;
+    gap: 50px;
+}
+
+
+.centertext {
+    padding-left: 500px;
+    /* display: none; */
+    position: absolute;
+    font-size: 43px;
+    font-weight: 700;
+    color: rgba(241, 114, 40, 1);
+
+}
+
+.imagesWork1 img {
+    /* height: 90px; */
+    position: absolute;
+
+}
+
+.imagesWork img {
+    position: relative;
+    padding-left: 70px;
+}
+
+.imagesWork .worktext {
+    text-align: center;
+}
+
+.imagesWork b {
+    margin-left: -130px;
+}
+
+.imagesWork1 b {
+    margin-left: 130px;
+
+
+}
+
+.imagesWork1 .worktext {
+    text-align: center;
+    padding-top: 183px;
+
+}
+
+
+.containerPopular h1 {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 43px;
+}
+
+.containerPopular .containerpop {
+    height: 125px;
+    left: -35px;
+    transform: scale(0.99);
+    margin-top: 300px;
+    z-index: 1;
+    position: absolute;
+}
+
+.containerwoog {
+    display: flex;
+    margin-top: 90px;
+    justify-content: center;
+    gap: 1px;
+}
+
+.popularfood {
+    width: 283px;
+    height: 469px;
+    border-radius: 41px;
+    transform: scale(0.85);
+    font-size: 20px;
+    margin: 0;
+}
+
+.popularfood .arena {
+    color: #ffb703;
+}
+
+.popularfood button {
+    width: 283px;
+    height: 60px;
+    border-radius: 8px;
+    background: rgba(241, 114, 40, 1);
+    outline: none;
+    border: none;
+    font-size: 18px;
+    font-weight: 700;
+    color: white;
+
+}
+
+.tec {
+    font-weight: 700;
+    font-size: 22px;
+    color: rgba(66, 66, 66, 1);
+}
+
+.arena {}
+
+.btnpopular {}
